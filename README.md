@@ -7,6 +7,10 @@ A lightweight Vite, React, and TypeScript dashboard for reviewing ticker-level e
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Build](https://img.shields.io/badge/build-passing-brightgreen.svg)
 
+## Preview
+
+![Investment Notes preview](./docs/screenshots/preview.png)
+
 ## Features
 
 - **Ticker Analysis Workspace** - Clean dashboard for reviewing equity notes and symbol metrics
