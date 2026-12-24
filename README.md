@@ -1,6 +1,14 @@
 # Investment Notes
 
-StockLab Pro investment notes and stock analysis dashboard.
+StockLab Pro investment notes and stock analysis dashboard built with Vite, React, and TypeScript.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  UI["React Dashboard (Vite)"] --> Notes["Structured Stock Notes"]
+  UI --> Build["Static Production Build (dist/)"]
+```
 
 ## Local Development
 
@@ -9,9 +17,10 @@ npm install
 npm run dev
 ```
 
-## Build
+## Build & Verification
 
 ```bash
+npm run typecheck
 npm run build
 ```
 
@@ -21,3 +30,7 @@ npm run build
 - Build command: `npm run build`
 - Output directory: `dist`
 - Production branch: `main`
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
